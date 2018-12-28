@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/2018122813.png)
 
-上一篇文章聊了一下java并发中常用的原子类的原理和Java 8的优化，具体请参见文章：大白话聊聊Java并发面试问题之Java 8如何优化CAS性能？。
+上一篇文章聊了一下java并发中常用的原子类的原理和Java 8的优化，具体请参见文章：[「并发编程」CAS](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DCAS)。
 
 这篇文章，我们来聊聊面试的时候比较有杀伤力的一个问题：聊聊你对AQS的理解？
 
