@@ -17,4 +17,6 @@
 ## 消息中间件
 * [「并发编程」CAS](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DCAS)
 * [「并发编程」AQS](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DAQS)
+* [「并发编程」公平锁](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8D%E5%85%AC%E5%B9%B3%E9%94%81)
+
 ## 并发编程
