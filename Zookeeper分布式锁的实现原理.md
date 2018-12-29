@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/2018122905.png)
 
-之前写过一篇文章（《拜托，面试请不要再问我Redis分布式锁的实现原理》），给大家说了一下Redisson这个开源框架是如何实现Redis分布式锁原理的，这篇文章再给大家聊一下ZooKeeper实现分布式锁的原理。
+之前写过一篇文章（[Redis分布式锁的实现原理](https://github.com/love-somnus/interview/wiki/Redis%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E7%9A%84%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)），给大家说了一下Redisson这个开源框架是如何实现Redis分布式锁原理的，这篇文章再给大家聊一下ZooKeeper实现分布式锁的原理。
 
 同理，我是直接基于比较常用的Curator这个开源框架，聊一下这个框架对ZooKeeper（以下简称zk）分布式锁的实现。
 
@@ -146,6 +146,14 @@ bingo！加锁成功！大家看下面的图，再来直观的感受一下整个
 最后，咱们来看下用Curator框架进行加锁和释放锁的一个过程：
 
 ```
+//定义锁节点名称
+InterProcessMutex lock = InterProcessMutex(clinet, "/lock/my_lock");
+
+lock.acquire();
+
+//业务代码逻辑
+
+lock.release();
 
 ```
 
