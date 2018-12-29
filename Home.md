@@ -1,12 +1,36 @@
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20181228001.png)
+#### 大型电商分布式系统实践
 
-访问量大的网站就是大型网站？
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20181228002.png)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践02](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B502)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
+* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
 
-访问量大的网站就是大型网站，这个说法不全对，从Alexa全球网站排名来看，hao123排名15，
-但是，hao123的主要内容就只有一张页面，从技术实现上来说，应该非常简单。
-因此，在我看来，光关注访问量还不够，我们还得关注另外一个维度的条件，即一个大型网站
-应该要有海量的数据，访问量和数据二者缺一不可。
-正是由于大型网站大访问量和大数据量的两个属性，给技术人员带来了一系列的挑战。
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20181228003.png)
+## 并发编程
+* [「并发编程」CAS](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DCAS)
+* [「并发编程」AQS](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DAQS)
+* [「并发编程」公平锁](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8D%E5%85%AC%E5%B9%B3%E9%94%81)
 
+## 消息中间件
+* [消息中间件使用场景](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF)
+* [消息中间件有什么缺点](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%9C%89%E4%BB%80%E4%B9%88%E7%BC%BA%E7%82%B9)
+* [消息中间件如何保证消息100%可靠投递](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%A6%82%E4%BD%95%E4%BF%9D%E8%AF%81%E6%B6%88%E6%81%AF100%25%E5%8F%AF%E9%9D%A0%E6%8A%95%E9%80%92)
+* [消息中间件消息的持久化](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%B6%88%E6%81%AF%E7%9A%84%E6%8C%81%E4%B9%85%E5%8C%96)
+
+## 分布式事务
+* [最终一致性分布式事务如何保障实际生产中99.99%高可用？](https://github.com/love-somnus/interview/wiki/%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E6%80%A7%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E5%A6%82%E4%BD%95%E4%BF%9D%E9%9A%9C%E5%AE%9E%E9%99%85%E7%94%9F%E4%BA%A7%E4%B8%AD99.99%25%E9%AB%98%E5%8F%AF%E7%94%A8%EF%BC%9F)
+* [TCC分布式事务的实现原理](https://github.com/love-somnus/interview/wiki/TCC%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E7%9A%84%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
+* [分布式事务解决方案](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+
+## 分布式锁
+* [Redis分布式锁的实现原理](https://github.com/love-somnus/interview/wiki/Redis%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E7%9A%84%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
+* [Zookeeper分布式锁的实现原理](https://github.com/love-somnus/interview/wiki/Zookeeper%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E7%9A%84%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
+* [分布式锁高并发优化实践](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E9%AB%98%E5%B9%B6%E5%8F%91%E4%BC%98%E5%8C%96%E5%AE%9E%E8%B7%B5)
