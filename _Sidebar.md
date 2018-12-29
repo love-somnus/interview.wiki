@@ -25,6 +25,7 @@
 
 ## Redis
 * [Redis的持久化方式RDB和AOF的区别](https://github.com/love-somnus/interview/wiki/Redis%E7%9A%84%E6%8C%81%E4%B9%85%E5%8C%96%E6%96%B9%E5%BC%8FRDB%E5%92%8CAOF%E7%9A%84%E5%8C%BA%E5%88%AB)
+* [Redis部署方式](https://github.com/love-somnus/interview/wiki/Redis%E9%83%A8%E7%BD%B2%E6%96%B9%E5%BC%8F)
 
 #### 大型电商分布式系统实践
 
