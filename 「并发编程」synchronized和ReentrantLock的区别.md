@@ -17,6 +17,8 @@
 > 读写锁将对一个资源（比如文件）的访问分成了2个锁，一个读锁和一个写锁。正因为有了读写锁，才使得多个线程之间的读操作不会发生冲突。`ReadWriteLock`就是读写锁，它是一个接口，`ReentrantReadWriteLock`实现了这个接口。可以通过`readLock()`获取读锁，通过`writeLock()`获取写锁。
 
 
+
+
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/091.png)
 
 ### 可重入性
@@ -40,9 +42,11 @@
 
 ### 功能的区别
 
->便利性：很明显`synchronized`的使用比较方便简洁，并且由编译器去保证锁的加锁和释放，而`ReenTrantLock`需要手工声明来加锁和释放锁，为了避免忘记手工释放锁造成死锁，所以最好在finally中声明释放锁。
+>便利性：很明显`synchronized`的使用比较方便简洁，并且由编译器去保证锁的加锁和释放，而`ReenTrantLock`需要手工声明来加锁和释放锁，为了避免忘记手工释放锁造成死锁，所以最好在`finally`中声明释放锁。
 
->锁的细粒度和灵活度：很明显ReenTrantLock优于Synchronized。
+>锁的细粒度和灵活度：很明显`ReenTrantLock`优于`synchronized`。
+
+
 
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/092.png)
 
