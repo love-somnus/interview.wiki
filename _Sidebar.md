@@ -3,6 +3,7 @@
 * [「并发编程」AQS](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DAQS)
 * [「并发编程」公平锁](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8D%E5%85%AC%E5%B9%B3%E9%94%81)
 * [「并发编程」线程池](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8D%E7%BA%BF%E7%A8%8B%E6%B1%A0)
+* [「并发编程」synchronized和ReentrantLock的区别](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8Dsynchronized%E5%92%8CReentrantLock%E7%9A%84%E5%8C%BA%E5%88%AB)
 
 ## 消息中间件
 * [消息中间件使用场景](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF)
