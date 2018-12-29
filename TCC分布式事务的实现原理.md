@@ -4,8 +4,6 @@
 
 所以咱们这篇文章，就用大白话+手工绘图，并结合一个电商系统的案例实践，来给大家讲清楚到底什么是TCC分布式事务。
 
-首先说一下，这里可能会牵扯到一些Spring Cloud的原理，如果有不太清楚的同学，可以参考之前的文章：《拜托，面试请不要再问我Spring Cloud底层原理！》。
-
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/027.png)
 
 咱们先来看看业务场景，假设你现在有一个电商系统，里面有一个支付订单的场景。
