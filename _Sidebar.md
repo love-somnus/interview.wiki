@@ -23,6 +23,9 @@
 * [Zookeeper分布式锁的实现原理](https://github.com/love-somnus/interview/wiki/Zookeeper%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E7%9A%84%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
 * [分布式锁高并发优化实践](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E9%AB%98%E5%B9%B6%E5%8F%91%E4%BC%98%E5%8C%96%E5%AE%9E%E8%B7%B5)
 
+## Redis
+* [Redis的持久化方式RDB和AOF的区别](https://github.com/love-somnus/interview/wiki/Redis%E7%9A%84%E6%8C%81%E4%B9%85%E5%8C%96%E6%96%B9%E5%BC%8FRDB%E5%92%8CAOF%E7%9A%84%E5%8C%BA%E5%88%AB)
+
 #### 大型电商分布式系统实践
 
 * [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
