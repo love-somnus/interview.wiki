@@ -6,7 +6,7 @@
 * [幂等性](https://github.com/love-somnus/interview/wiki/%E5%B9%82%E7%AD%89%E6%80%A7)
 * [缓存击穿](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E5%87%BB%E7%A9%BF)
 * [缓存穿透](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E7%A9%BF%E9%80%8F)
-* [缓存雪崩](https://github.com/love-somnus/interview/wiki/Java%E5%9F%BA%E7%A1%80)
+* [缓存雪崩](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E9%9B%AA%E5%B4%A9)
 
 ## 并发编程
 * [「并发编程」CAS](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DCAS)
