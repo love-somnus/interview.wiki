@@ -1,1 +1,1 @@
-![](![](https://github.com/love-somnus/interview/wiki/2018123114.png))
+![](https://github.com/love-somnus/interview/wiki/2018123114.png)
