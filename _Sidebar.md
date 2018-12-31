@@ -24,6 +24,7 @@
 * [分布式锁高并发优化实践](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E9%AB%98%E5%B9%B6%E5%8F%91%E4%BC%98%E5%8C%96%E5%AE%9E%E8%B7%B5)
 
 ## Redis
+* [Redis数据类型](https://github.com/love-somnus/interview/wiki/Redis%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
 * [Redis的持久化方式RDB和AOF的区别](https://github.com/love-somnus/interview/wiki/Redis%E7%9A%84%E6%8C%81%E4%B9%85%E5%8C%96%E6%96%B9%E5%BC%8FRDB%E5%92%8CAOF%E7%9A%84%E5%8C%BA%E5%88%AB)
 * [Redis部署方式](https://github.com/love-somnus/interview/wiki/Redis%E9%83%A8%E7%BD%B2%E6%96%B9%E5%BC%8F)
 
