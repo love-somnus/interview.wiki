@@ -3,6 +3,7 @@
 
 ## 重点
 * [限流](https://github.com/love-somnus/interview/wiki/%E9%99%90%E6%B5%81)
+* [幂等性](https://github.com/love-somnus/interview/wiki/%E9%99%90%E6%B5%81)
 * [缓存穿透](https://github.com/love-somnus/interview/wiki/Java%E5%9F%BA%E7%A1%80)
 * [缓存雪崩](https://github.com/love-somnus/interview/wiki/Java%E5%9F%BA%E7%A1%80)
 
