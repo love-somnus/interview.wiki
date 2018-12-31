@@ -40,8 +40,10 @@
 * [Zookeeper设计目的](https://github.com/love-somnus/interview/wiki/Zookeeper%E8%AE%BE%E8%AE%A1%E7%9B%AE%E7%9A%84)
 * [Zookeeper选主流程](https://github.com/love-somnus/interview/wiki/Zookeeper%E9%80%89%E4%B8%BB%E6%B5%81%E7%A8%8B)
 
-#### 大型电商分布式系统实践
+## 数据库
+* [事务四大特征：ACID](https://github.com/love-somnus/interview/wiki/%E4%BA%8B%E5%8A%A1%E5%9B%9B%E5%A4%A7%E7%89%B9%E5%BE%81%EF%BC%9AACID)
 
+#### 大型电商分布式系统实践
 * [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
 * [大型电商分布式系统实践02](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B502)
 * [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
