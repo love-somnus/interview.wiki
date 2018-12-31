@@ -28,13 +28,12 @@
 * [Redis部署方式](https://github.com/love-somnus/interview/wiki/Redis%E9%83%A8%E7%BD%B2%E6%96%B9%E5%BC%8F)
 
 ## Zookeeper
-* [Zookeeper提供了什么]()
-* [Zookeeper可以做什么]()
-* [Zookeeper角色描述]()
-* [Zookeeper工作原理]()
-* [Zookeeper选主流程]()
-* [Zookeeper同步流程]()
-* [Zookeeper工作流程]()
+* [Zookeeper提供了什么](https://github.com/love-somnus/interview/wiki/Zookeeper%E6%8F%90%E4%BE%9B%E4%BA%86%E4%BB%80%E4%B9%88)
+* [Zookeeper可以做什么](https://github.com/love-somnus/interview/wiki/Zookeeper%E5%8F%AF%E4%BB%A5%E5%81%9A%E4%BB%80%E4%B9%88)
+* [Zookeeper角色描述](https://github.com/love-somnus/interview/wiki/Zookeeper%E8%A7%92%E8%89%B2%E6%8F%8F%E8%BF%B0)
+* [Zookeeper工作原理](https://github.com/love-somnus/interview/wiki/Zookeeper%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
+* [Zookeeper设计目的](https://github.com/love-somnus/interview/wiki/Zookeeper%E8%AE%BE%E8%AE%A1%E7%9B%AE%E7%9A%84)
+* [Zookeeper选主流程](https://github.com/love-somnus/interview/wiki/Zookeeper%E9%80%89%E4%B8%BB%E6%B5%81%E7%A8%8B)
 
 #### 大型电商分布式系统实践
 
