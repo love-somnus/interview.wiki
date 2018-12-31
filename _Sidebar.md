@@ -58,3 +58,6 @@
 
 ## Maven
 * [Maven：mirror和repository 区别](https://github.com/love-somnus/interview/wiki/Maven%EF%BC%9Amirror%E5%92%8Crepository-%E5%8C%BA%E5%88%AB)
+
+## 单点登录
+* [单点登录](https://github.com/love-somnus/interview/wiki/%E5%8D%95%E7%82%B9%E7%99%BB%E5%BD%95)
