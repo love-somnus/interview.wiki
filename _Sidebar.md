@@ -27,6 +27,15 @@
 * [Redis的持久化方式RDB和AOF的区别](https://github.com/love-somnus/interview/wiki/Redis%E7%9A%84%E6%8C%81%E4%B9%85%E5%8C%96%E6%96%B9%E5%BC%8FRDB%E5%92%8CAOF%E7%9A%84%E5%8C%BA%E5%88%AB)
 * [Redis部署方式](https://github.com/love-somnus/interview/wiki/Redis%E9%83%A8%E7%BD%B2%E6%96%B9%E5%BC%8F)
 
+## Zookeeper
+* [Zookeeper提供了什么]()
+* [Zookeeper可以做什么]()
+* [Zookeeper角色描述]()
+* [Zookeeper工作原理]()
+* [Zookeeper选主流程]()
+* [Zookeeper同步流程]()
+* [Zookeeper工作流程]()
+
 #### 大型电商分布式系统实践
 
 * [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
