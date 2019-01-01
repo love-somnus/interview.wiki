@@ -53,21 +53,6 @@
 ## 数据库
 * [事务四大特征：ACID](https://github.com/love-somnus/interview/wiki/%E4%BA%8B%E5%8A%A1%E5%9B%9B%E5%A4%A7%E7%89%B9%E5%BE%81%EF%BC%9AACID)
 
-#### 大型电商分布式系统实践
-* [大型电商分布式系统实践01](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B501)
-* [大型电商分布式系统实践02](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B502)
-* [大型电商分布式系统实践03](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B503)
-* [大型电商分布式系统实践04](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B504)
-* [大型电商分布式系统实践05](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B505)
-* [大型电商分布式系统实践06](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B506)
-* [大型电商分布式系统实践07](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B507)
-* [大型电商分布式系统实践08](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B508)
-* [大型电商分布式系统实践09](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B509)
-* [大型电商分布式系统实践10](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B510)
-* [大型电商分布式系统实践11](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B511)
-* [大型电商分布式系统实践12](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B512)
-* [大型电商分布式系统实践13](https://github.com/love-somnus/interview/wiki/%E5%A4%A7%E5%9E%8B%E7%94%B5%E5%95%86%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E5%AE%9E%E8%B7%B513)
-
 ## Maven
 * [Maven：mirror和repository 区别](https://github.com/love-somnus/interview/wiki/Maven%EF%BC%9Amirror%E5%92%8Crepository-%E5%8C%BA%E5%88%AB)
 
