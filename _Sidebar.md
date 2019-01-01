@@ -1,5 +1,6 @@
 ## Java基础
 * [「Java基础」](https://github.com/love-somnus/interview/wiki/Java%E5%9F%BA%E7%A1%80)
+* [「Java基础」ThreadLocal](https://github.com/love-somnus/interview/wiki/%E3%80%8CJava%E5%9F%BA%E7%A1%80%E3%80%8DThreadLocal)
 
 ## 重点
 * [限流](https://github.com/love-somnus/interview/wiki/%E9%99%90%E6%B5%81)
