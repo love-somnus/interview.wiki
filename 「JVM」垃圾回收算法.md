@@ -1,4 +1,6 @@
 
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/32372f313134323732332e6a7067.jpg)
+
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102154714.png)
 
 标记清除算法分为两个步骤，标记和清除。 首先将需要回收的对象标记起来，然后统一清除。但是存在两个主要的问题:
