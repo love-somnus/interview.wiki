@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102152736.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102154714.png)
 
 标记清除算法分为两个步骤，标记和清除。 首先将需要回收的对象标记起来，然后统一清除。但是存在两个主要的问题:
 
@@ -12,7 +12,8 @@
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/1201699-20170728182902571-530629694.png)
 
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102152819.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102154505.png)
+
 
 复制算法是将内存划分为两块大小相等的区域，每次使用时都只用其中一块区域，当发生垃圾回收时会将存活的对象全部复制到未使用的区域，然后对之前的区域进行全部回收。
 
@@ -28,7 +29,7 @@
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/1201699-20170728183605946-402965209.png)
 
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102152923.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102154621.png)
 
 复制算法如果在存活对象较多时效率明显会降低，特别是在老年代中并没有多余的内存区域可以提供内存担保。
 
