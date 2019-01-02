@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102102545.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102155154.png)
 
 首先SOA和微服务架构一个层面的东西，而对于ESB和微服务网关是一个层面的东西，一个谈到是架构风格和方法，一个谈的是实现工具或组件。
 
@@ -9,7 +9,7 @@
     微服务架构 = 80%的SOA服务架构思想 + 100%的组件化架构思想 + 80%的领域建模思想
 
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102102710.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102155226.png)
 
 **1. ESB（企业服务总线）**：简单 来说 ESB 就是一根管道，用来连接各个服务节点。为了集 成不同系统，不同协议的服务，ESB 做了消息的转化解释和路由工作，让不同的服务互联互通；
 
@@ -21,7 +21,7 @@
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20180619101151192.png)
 
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102103046.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102155300.png)
 
 - **系统集成**：站在系统的角度，解决企业系统间的通信问 题，把原先散乱、无规划的系统间的网状结构，梳理成 规整、可治理的系统间星形结构，这一步往往需要引入 一些产品，比如 ESB、以及技术规范、服务管理规范； 这一步解决的核心问题是【**有序**】
 
@@ -30,7 +30,7 @@
 - **业务的服务化**：站在企业的角度，把企业职能抽象成 可复用、可组装的服务；把原先职能化的企业架构转变为服务化的企业架构，进一步提升企业的对外服务能力；“前面两步都是从技术层面来解决系统调用、系统功能复用的问题”。第三步，则是以业务驱动把一个业务单元封装成一项服务。这一步解决的核心问题是【**高效**】
 
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102103203.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102155348.png)
 
 **1. 通过服务实现组件化**
 > 开发者不再需要协调其它服务部署对本服务的影响。
@@ -48,7 +48,7 @@
 > Java EE部署架构，通过展现层打包WARs，业务层划分到JARs最后部署为EAR一个大包，而微服务则打开了这个黑盒子，把应用拆分成为一个一个的单个服务，应用Docker技术，不依赖任何服务器和数据模型，是一个全栈应用，可以通过自动化方式独立部署，每个服务运行在自己的进程中，通过轻量的通讯机制联系，经常是基于HTTP资源API，这些服务基于业务能力构建，能实现集中化管理（因为服务太多啦，不集中管理就无法DevOps啦）。
 
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102103543.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102155433.png)
 
 |功能|SOA|微服务
 |------|------|------|
