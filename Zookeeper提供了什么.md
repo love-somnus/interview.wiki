@@ -1,4 +1,6 @@
-![](https://github.com/love-somnus/interview/wiki/2018123111.png)
+
+
+![](https://github.com/love-somnus/interview/wiki/363338353635342e6a7067.jpg)
 
 zookeeper维护一个如下图的文件结构
 
