@@ -2,6 +2,10 @@
 * [「Java基础」](https://github.com/love-somnus/interview/wiki/Java%E5%9F%BA%E7%A1%80)
 * [「Java基础」ThreadLocal](https://github.com/love-somnus/interview/wiki/%E3%80%8CJava%E5%9F%BA%E7%A1%80%E3%80%8DThreadLocal)
 
+## JVM
+* [「JVM」内存模型](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B)
+* [「JVM」类加载机制](https://github.com/love-somnus/interview/wiki/%E3%80%8CJava%E5%9F%BA%E7%A1%80%E3%80%8DThreadLocal)
+
 ## 微服务
 * [「微服务」RPC](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DRPC)
 * [「微服务」SOA架构和微服务架构的区别](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DSOA%E6%9E%B6%E6%9E%84%E5%92%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%9E%B6%E6%9E%84%E7%9A%84%E5%8C%BA%E5%88%AB)
