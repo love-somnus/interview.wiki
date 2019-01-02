@@ -54,12 +54,13 @@
 * [Redis部署方式](https://github.com/love-somnus/interview/wiki/Redis%E9%83%A8%E7%BD%B2%E6%96%B9%E5%BC%8F)
 
 ## Zookeeper
-* [Zookeeper提供了什么](https://github.com/love-somnus/interview/wiki/Zookeeper%E6%8F%90%E4%BE%9B%E4%BA%86%E4%BB%80%E4%B9%88)
-* [Zookeeper可以做什么](https://github.com/love-somnus/interview/wiki/Zookeeper%E5%8F%AF%E4%BB%A5%E5%81%9A%E4%BB%80%E4%B9%88)
-* [Zookeeper角色描述](https://github.com/love-somnus/interview/wiki/Zookeeper%E8%A7%92%E8%89%B2%E6%8F%8F%E8%BF%B0)
-* [Zookeeper工作原理](https://github.com/love-somnus/interview/wiki/Zookeeper%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
-* [Zookeeper设计目的](https://github.com/love-somnus/interview/wiki/Zookeeper%E8%AE%BE%E8%AE%A1%E7%9B%AE%E7%9A%84)
-* [Zookeeper选主流程](https://github.com/love-somnus/interview/wiki/Zookeeper%E9%80%89%E4%B8%BB%E6%B5%81%E7%A8%8B)
+* [「Zookeeper」znode节点](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8Dznode%E8%8A%82%E7%82%B9)
+* [「Zookeeper」提供了什么](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E6%8F%90%E4%BE%9B%E4%BA%86%E4%BB%80%E4%B9%88)
+* [「Zookeeper」可以做什么](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E5%8F%AF%E4%BB%A5%E5%81%9A%E4%BB%80%E4%B9%88)
+* [「Zookeeper」角色描述](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E8%A7%92%E8%89%B2%E6%8F%8F%E8%BF%B0)
+* [「Zookeeper」工作原理](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
+* [「Zookeeper」设计目的](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E8%AE%BE%E8%AE%A1%E7%9B%AE%E7%9A%84)
+* [「Zookeeper」选主流程](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E9%80%89%E4%B8%BB%E6%B5%81%E7%A8%8B)
 
 ## 数据库
 * [事务四大特征：ACID](https://github.com/love-somnus/interview/wiki/%E4%BA%8B%E5%8A%A1%E5%9B%9B%E5%A4%A7%E7%89%B9%E5%BE%81%EF%BC%9AACID)
