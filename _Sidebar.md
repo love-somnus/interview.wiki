@@ -6,6 +6,7 @@
 * [「JVM」内存模型](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B)
 * [「JVM」类加载机制](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E5%8A%A0%E8%BD%BD%E6%9C%BA%E5%88%B6)
 * [「JVM」类加载过程](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E5%8A%A0%E8%BD%BD%E8%BF%87%E7%A8%8B)
+* [「JVM」垃圾回收算法](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E7%AE%97%E6%B3%95)
 
 ## 微服务
 * [「微服务」RPC](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DRPC)
