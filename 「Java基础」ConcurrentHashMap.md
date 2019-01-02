@@ -24,14 +24,13 @@ JDK1.7（上面有示意图）
 
 **ConcurrentHashMap 是由 Segment 数组结构和 HashEntry 数组结构组成。**
 
-Segment 实现了 ReentrantLock,所以 Segment 是一种可重入锁，扮演锁的角色。HashEntry 用于存储键值对数据。
+**Segment** 实现了 **ReentrantLock**,所以 **Segment** 是一种可重入锁，扮演锁的角色。**HashEntry** 用于存储键值对数据。
 ```java
 static class Segment<K,V> extends ReentrantLock implements Serializable {
 }
 ```
-一个 `ConcurrentHashMap` 里包含一个 `Segment` 数组。`Segment` 的结构和`HashMap`类似，是一种数组和链表结构，一个 `Segment` 包含一个 `HashEntry` 数组，每个 `HashEntry` 是一个链表结构的元素，每个 Segment 守护着一个`HashEntry`数组里的元素，当对 `HashEntry` 数组的数据进行修改时，必须首先获得对应的 `Segment`的锁。
+一个 **ConcurrentHashMap** 里包含一个 **Segment** 数组。**Segment** 的结构和**HashMap**类似，是一种数组和链表结构，一个 **Segment** 包含一个 **HashEntry** 数组，每个 **HashEntry** 是一个链表结构的元素，每个 **Segment** 守护着一个**HashEntry**数组里的元素，当对 H**ashEntry** 数组的数据进行修改时，必须首先获得对应的 **Segment**的锁。
 
 JDK1.8 （上面有示意图）
-`ConcurrentHashMap`取消了`Segment`分段锁，采用`CAS`和`synchronized`来保证并发安全。数据结构跟HashMap1.8的结构类似，数组+链表/红黑二叉树。
-
-`synchronized`只锁定当前链表或红黑二叉树的首节点，这样只要hash不冲突，就不会产生并发，效率又提升N倍。
+**ConcurrentHashMap**取消了**Segment**分段锁，采用**CAS**和**synchronized**来保证并发安全。数据结构跟HashMap1.8的结构类似，数组+链表/红黑二叉树。
+**synchronized**只锁定当前链表或红黑二叉树的首节点，这样只要hash不冲突，就不会产生并发，效率又提升N倍。
