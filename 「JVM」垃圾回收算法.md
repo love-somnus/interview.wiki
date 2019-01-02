@@ -39,6 +39,8 @@
 
 
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102153020.png)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102154241.png)
+
 
 现代多数的商用 JVM 的垃圾收集器都是采用的分代回收算法，和之前所提到的算法并没有新的内容。
 
