@@ -38,7 +38,6 @@
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/1201699-20170728185106180-1986627371.png)
 
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102153020.png)
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102154241.png)
 
 
