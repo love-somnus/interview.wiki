@@ -1,6 +1,6 @@
 ## Java基础
 * [「Java基础」ThreadLocal](https://github.com/love-somnus/interview/wiki/%E3%80%8CJava%E5%9F%BA%E7%A1%80%E3%80%8DThreadLocal)
- [「Java基础」ConcurrentHashMap](https://github.com/love-somnus/interview/wiki/%E3%80%8CJava%E5%9F%BA%E7%A1%80%E3%80%8DConcurrentHashMap)
+* [「Java基础」ConcurrentHashMap](https://github.com/love-somnus/interview/wiki/%E3%80%8CJava%E5%9F%BA%E7%A1%80%E3%80%8DConcurrentHashMap)
 
 ## JVM
 * [「JVM」内存模型](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B)
