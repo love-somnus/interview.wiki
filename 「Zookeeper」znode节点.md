@@ -1,5 +1,5 @@
 
-![](https://github.com/love-somnus/interview/wiki/Lusifer201810170011.png)
+![](https://github.com/love-somnus/interview/wiki/znode.png)
 
 
 >- **data**：Znode 存储的数据信息。
