@@ -1,5 +1,4 @@
 ## Java基础
-* [「Java基础」](https://github.com/love-somnus/interview/wiki/Java%E5%9F%BA%E7%A1%80)
 * [「Java基础」ThreadLocal](https://github.com/love-somnus/interview/wiki/%E3%80%8CJava%E5%9F%BA%E7%A1%80%E3%80%8DThreadLocal)
 
 ## JVM
@@ -7,6 +6,7 @@
 * [「JVM」类加载机制](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E5%8A%A0%E8%BD%BD%E6%9C%BA%E5%88%B6)
 * [「JVM」类加载过程](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E5%8A%A0%E8%BD%BD%E8%BF%87%E7%A8%8B)
 * [「JVM」垃圾回收算法](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E7%AE%97%E6%B3%95)
+* [「JVM」引用类型](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%BC%95%E7%94%A8%E7%B1%BB%E5%9E%8B)
 
 ## 微服务
 * [「微服务」RPC](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DRPC)
