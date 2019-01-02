@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/wiki/love-somnus/interview/32372f313134323732332e6a7067.jpg)
+![](https://raw.githubusercontent.com/wiki/love-somnus/interview/垃圾收集算法.png)
 
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190102154714.png)
 
