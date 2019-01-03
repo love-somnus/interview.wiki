@@ -1,5 +1,3 @@
-
-
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190103010.png)
 
 双亲委派模型中除了启动类加载器之外其余都需要有自己的父类加载器
