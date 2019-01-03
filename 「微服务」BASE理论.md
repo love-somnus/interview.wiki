@@ -1,7 +1,7 @@
 **BASE是Basically Available（基本可用）、Soft state（软状态）和Eventually consistent（最终一致性）三个短语的缩写**。BASE理论是对CAP中一致性和可用性权衡的结果，其来源于对大规模互联网系统分布式实践的总结， 是基于CAP定理逐步演化而来的。BASE理论的核心思想是：**即使无法做到强一致性，但每个应用都可以根据自身业务特点，采用适当的方式来使系统达到最终一致性**。接下来看一下BASE中的三要素：
 
 
-![](https://github.com/love-somnus/interview/wiki/QQ图片20190103171116.png)
+![](https://github.com/love-somnus/interview/wiki/20190103171116.png)
 
 
 基本可用是指分布式系统在出现不可预知故障的时候，允许损失部分可用性----注意，这绝不等价于系统不可用。比如：
@@ -10,13 +10,13 @@
 
 >2. 系统功能上的损失：正常情况下，在一个电子商务网站上进行购物的时候，消费者几乎能够顺利完成每一笔订单，但是在一些节日大促购物高峰的时候，由于消费者的购物行为激增，为了保护购物系统的稳定性，部分消费者可能会被引导到一个降级页面
 
-![](https://github.com/love-somnus/interview/wiki/QQ图片20190103171204.png)
+![](https://github.com/love-somnus/interview/wiki/20190103171204.png)
 
 
 
 软状态指允许系统中的数据存在中间状态，并认为该中间状态的存在不会影响系统的整体可用性，即允许系统在不同节点的数据副本之间进行数据同步的过程存在延时
 
-![](https://github.com/love-somnus/interview/wiki/QQ图片20190103171242.png)
+![](https://github.com/love-somnus/interview/wiki/20190103171242.png)
 
 
 
