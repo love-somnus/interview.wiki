@@ -12,6 +12,8 @@
 ## 微服务
 * [「微服务」RPC](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DRPC)
 * [「微服务」SOA架构和微服务架构的区别](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DSOA%E6%9E%B6%E6%9E%84%E5%92%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%9E%B6%E6%9E%84%E7%9A%84%E5%8C%BA%E5%88%AB)
+* [「微服务」CAP理论](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DRPC)
+* [「微服务」BASE理论](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DRPC)
 
 ## 重点
 * [限流](https://github.com/love-somnus/interview/wiki/%E9%99%90%E6%B5%81)
@@ -54,6 +56,7 @@
 * [Redis部署方式](https://github.com/love-somnus/interview/wiki/Redis%E9%83%A8%E7%BD%B2%E6%96%B9%E5%BC%8F)
 
 ## Zookeeper
+* [「Zookeeper」CAP理论](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8DCAP%E7%90%86%E8%AE%BA)
 * [「Zookeeper」znode节点](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8Dznode%E8%8A%82%E7%82%B9)
 * [「Zookeeper」提供了什么](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E6%8F%90%E4%BE%9B%E4%BA%86%E4%BB%80%E4%B9%88)
 * [「Zookeeper」可以做什么](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E5%8F%AF%E4%BB%A5%E5%81%9A%E4%BB%80%E4%B9%88)
