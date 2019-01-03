@@ -11,7 +11,7 @@
 
 ![](https://github.com/love-somnus/interview/wiki/20170321151629896.png)
 
-`ThreadLocal`的实现是这样的：每个Thread维护一个`ThreadLocalMap`映射表，这个映射表的 key是`ThreadLocal`实例本身，`value` 是真正需要存储的Object。
+`ThreadLocal`的实现是这样的：**每个Thread维护一个`ThreadLocalMap`映射表，这个映射表的 `key`是`ThreadLocal`实例本身，`value` 是真正需要存储的Object**。
 
 也就是说 `ThreadLocal`本身并不存储值，它只是作为一个 `key` 来让线程从`ThreadLocalMap` 获取`value`。值得注意的是图中的虚线，表示`ThreadLocalMap`是使用 `ThreadLocal`的弱引用作为 `Key`的，弱引用的对象在 GC 时会被回收。
 
@@ -30,7 +30,7 @@
 
 ![](https://github.com/love-somnus/interview/wiki/20190101173204.png)
 
-从表面上看内存泄漏的根源在于使用了弱引用。网上的文章大多着重分析`ThreadLocal`使用了弱引用会导致内存泄漏，但是另一个问题也同样值得思考：为什么使用弱引用而不是强引用？
+从表面上看内存泄漏的根源在于使用了弱引用。网上的文章大多着重分析`ThreadLocal`使用了弱引用会导致内存泄漏，但是另一个问题也同样值得思考：**为什么使用弱引用而不是强引用？**
 
 我们先来看看官方文档的说法：
 >To help deal with every large and long-lived usages, the hash table entries user WeakReferences for keys
