@@ -24,8 +24,8 @@
 
 但是这些被动的预防措施并不能保证不会内存泄漏：
 
-- 使用`static`的`ThreadLocal`，延长了`ThreadLocal`的生命周期，可能导致的内存泄漏。
-- 分配使用了`ThreadLocal`又不再调用`get()`,`set()`,`remove()`方法，那么就会导致内存泄漏。
+- **使用`static`的`ThreadLocal`，延长了`ThreadLocal`的生命周期，可能导致的内存泄漏**。
+- **分配使用了`ThreadLocal`又不再调用`get()`,`set()`,`remove()`方法，那么就会导致内存泄漏**。
 
 
 ![](https://github.com/love-somnus/interview/wiki/20190101173204.png)
