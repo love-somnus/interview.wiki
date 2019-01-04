@@ -1,8 +1,31 @@
 ### RPC远程过程调用（Remote Proceduce Call）
 
-- RPC技术是指RPC协议：定义了rpc实现的规范，核心过程包括了客户端和服务端的`通讯协议`、`寻址`、`数据序列化和反序列化`（**比如：Protobuf、Kryo、Hessian、Jackson 等，它们可以取代 Java 默认的序列化，从而提供更高效的性能**）。
+![](https://github.com/love-somnus/interview/wiki/20180301164224990.png)
 
-http、dubbo-rpc、rmi都属于rpc的其中一种协议
+- RPC技术是指RPC协议：定义了rpc实现的规范，核心过程包括了客户端和服务端的`通讯协议`(tcp)、`寻址`、`数据序列化和反序列化`（**比如：Protobuf、Kryo、Hessian、Jackson 等，它们可以取代 Java 默认的序列化，从而提供更高效的性能**）。
+
+**http、dubbo-rpc、rmi都属于rpc的其中一种协议**
+
+![](https://github.com/love-somnus/interview/wiki/20180301164239237.png)
+
+> 1. 地址：服务提供者地址；
+> 2. 端口：协议指定开放的端口；
+> 3. 运行服务:
+>>- netty（默认）
+>>- mina
+>>- RMI 服务
+>>- servlet 容器（jetty、Tomcat、Jboss）
+> 4. 报文编码（编解码）：协议报文编码 。注①:http 报文编码 。注②:Dubbo 报文编码
+> 5. dubbo序列化方式：
+>>- Hessian2Serialization、(默认)
+>>- DubboSerialization、
+>>- JavaSerialization
+>>- JsonSerialization
+
+![](https://github.com/love-somnus/interview/wiki/20180301164312998.png)
+
+
+**Dubbo中所支持RPC协议使用**
 
 |名称 |实现描述 |连接描述 | 适用场景|
 |---| ---|--- | ---|
