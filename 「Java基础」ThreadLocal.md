@@ -41,8 +41,8 @@ static class ThreadLocalMap {
 
 ![](https://github.com/love-somnus/interview/wiki/20190101151117.png)
 
-> **内存泄漏memory leak **：是指程序在申请内存后，无法释放已申请的内存空间，一次内存泄漏似乎不会有大的影响，但内存泄漏堆积后的后果就是**内存溢出**。 
-> **内存溢出 out of memory** ：没内存可以分配给新的对象了。 
+> - **内存泄漏memory leak **：是指程序在申请内存后，无法释放已申请的内存空间，一次内存泄漏似乎不会有大的影响，但内存泄漏堆积后的后果就是**内存溢出**。 
+> - **内存溢出 out of memory** ：没内存可以分配给新的对象了。 
 
 `ThreadLocal`的内部是**ThreadLocalMap**。`ThreadLocalMap`内部是由一个**Entry数组**组成。`Entry`类的构造函数为 **Entry（弱引用的`ThreadLocal`对象， Object value对象）**。因为`Entry`的`key`是一个弱引用的`ThreadLocal`对象，所以在 垃圾回收 之前，将会**清除此`Entry`对象的key**。那么， `ThreadLocalMap` 中就会出现 `key` 为 `null` 的 `Entry`，就**没有办法访问这些 `key` 为 `null` 的 `Entry` 的 `value`。这些 `value` 被`Entry`对象引用**，所以`value`所占内存不会被释放。
 
@@ -66,6 +66,7 @@ static class ThreadLocalMap {
 因此，可以理解到为什么JDK源码中要把`Entry`对象，用 **弱引用的`ThreadLocal`对象，设计为key**，那是因为要**手动编写代码释放`ThreadLocalMap`中 `key`为`null`的`Entry`对象**。
 
 > 为什么要将`ThreadLocal`设计为弱引用？
+>
 > 答：因为弱引用的对象的生命周期直到下一次垃圾回收之前被回收。弱引用的对象将会被置为null。我们可以通过**判断弱引用对象是否已经为null，来进行相关的操作**。在`ThreadLocalMap`中，如果键`ThreadLocal`已经被回收，说明`ThreadLocal`对象已经为null，所以其对应的值已经无法被访问到。这个时候，需要及时手动编写代码清理掉这个键值对，防止内存泄露导致的内存溢出。
 
 ![](https://github.com/love-somnus/interview/wiki/20190101173847.png)
