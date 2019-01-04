@@ -7,6 +7,7 @@
 * [「JVM」类加载机制](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E5%8A%A0%E8%BD%BD%E6%9C%BA%E5%88%B6)
 * [「JVM」类加载过程](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E5%8A%A0%E8%BD%BD%E8%BF%87%E7%A8%8B)
 * [「JVM」垃圾回收算法](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E7%AE%97%E6%B3%95)
+* [「JVM」对象是否存活算法](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%AF%B9%E8%B1%A1%E6%98%AF%E5%90%A6%E5%AD%98%E6%B4%BB%E7%AE%97%E6%B3%95)
 * [「JVM」引用类型](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%BC%95%E7%94%A8%E7%B1%BB%E5%9E%8B)
 
 ## 微服务
