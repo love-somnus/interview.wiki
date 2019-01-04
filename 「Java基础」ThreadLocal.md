@@ -11,10 +11,33 @@
 
 ![](https://github.com/love-somnus/interview/wiki/20170321151629896.png)
 
-`ThreadLocal`的实现是这样的：**每个Thread维护一个`ThreadLocalMap`映射表，这个映射表的 `key`是`ThreadLocal`实例本身，`value` 是真正需要存储的Object**。
+`ThreadLocal`的实现是这样的：**每个Thread维护一个`ThreadLocalMap`映射表，它用`Entry`来保存K-V结构数据的，但是`Entry`中`key`只能是ThreadLocal对象，这点被`Entry`的构造方法已经限定死了，`value` 是真正需要存储的Object**。
+
+```java
+static class ThreadLocalMap {
+
+    /**
+     * The entries in this hash map extend WeakReference, using
+     * its main ref field as the key (which is always a
+     * ThreadLocal object).  Note that null keys (i.e. entry.get()
+     * == null) mean that the key is no longer referenced, so the
+     * entry can be expunged from table.  Such entries are referred to
+     * as "stale entries" in the code that follows.
+     */
+    static class Entry extends WeakReference<ThreadLocal<?>> {
+        /** The value associated with this ThreadLocal. */
+        Object value;
+
+        Entry(ThreadLocal<?> k, Object v) {
+            super(k);
+            value = v;
+        }
+    }
+...
+}
+```
 
 也就是说 `ThreadLocal`本身并不存储值，它只是作为一个 `key` 来让线程从`ThreadLocalMap` 获取`value`。值得注意的是图中的虚线，表示`ThreadLocalMap`是使用 `ThreadLocal`的弱引用作为 `Key`的，弱引用的对象在 GC 时会被回收。
-
 
 ![](https://github.com/love-somnus/interview/wiki/20190101151117.png)
 
