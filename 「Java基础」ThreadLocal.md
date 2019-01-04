@@ -18,32 +18,32 @@
 
 ![](https://github.com/love-somnus/interview/wiki/20190101151117.png)
 
-**`ThreadLocalMap`使用`ThreadLocal`的弱引用作为`key`，如果一个`ThreadLocal` 没有外部强引用来引用它，那么系统 GC 的时候，这个`ThreadLocal`势必会被回收，这样一来，`ThreadLocalMap`中就会出现`key`为`null`的`Entry`，就没有办法访问这些`key`为`null`的`Entry`的`value`，如果当前线程再迟迟不结束的话，这些`key`为`null`的`Entry`的`value`就会一直存在一条强引用链：`Thread Ref -> Thread -> ThreaLocalMap -> Entry -> value`永远无法回收，造成内存泄漏。**
+> **内存泄漏memory leak **：是指程序在申请内存后，无法释放已申请的内存空间，一次内存泄漏似乎不会有大的影响，但内存泄漏堆积后的后果就是**内存溢出**。 
+> **内存溢出 out of memory** ：没内存可以分配给新的对象了。 
 
-其实，`ThreadLocalMap`的设计中已经考虑到这种情况，也加上了一些防护措施：在`ThreadLocal`的`get()`,`set()`,`remove()`的时候都会清除线程`ThreadLocalMap`里所有`key`为`null`的`value`。
+`ThreadLocal`的内部是**ThreadLocalMap**。`ThreadLocalMap`内部是由一个**Entry数组**组成。`Entry`类的构造函数为 **Entry（弱引用的`ThreadLocal`对象， Object value对象）**。因为`Entry`的`key`是一个弱引用的`ThreadLocal`对象，所以在 垃圾回收 之前，将会**清除此`Entry`对象的key**。那么， `ThreadLocalMap` 中就会出现 `key` 为 `null` 的 `Entry`，就**没有办法访问这些 `key` 为 `null` 的 `Entry` 的 `value`。这些 `value` 被`Entry`对象引用**，所以`value`所占内存不会被释放。
 
-但是这些被动的预防措施并不能保证不会内存泄漏：
+下图虚线表示弱引用。`ThreadLocal`对象被GC回收了，那么`key`变成了`null`。`Map`又是通过`key`拿到的`value`的对象。所以，GC在回收了key所占内存后，没法访问到`value`的值，因为需要通过`key`才能访问到`value`对象。另外，如图所示的引用链：**CurrentThread --> Map --> Entry --> value** ，所以，**在当前线程没有被回收的情况下，`value`所占内存也不会被回收**。所以可能会造成了**内存溢出**。
 
-- **使用`static`的`ThreadLocal`，延长了`ThreadLocal`的生命周期，可能导致的内存泄漏**。
-- **分配使用了`ThreadLocal`又不再调用`get()`,`set()`,`remove()`方法，那么就会导致内存泄漏**。
+![](https://github.com/love-somnus/interview/wiki/threadlocal.jpg)
 
+虚线表示是**弱引用**。弱引用只要继承`WeakReference<T>`类即可。所以说，当`ThreadLocal`对象被GC回收了以后，`Entry`对象的`key`就变成`null`了。这个时候没法访问到 Object Value了。并且最致命的是：**Entry持有Object value。所以，`value`的内存将不会被释放**。
 
 ![](https://github.com/love-somnus/interview/wiki/20190101173204.png)
 
-从表面上看内存泄漏的根源在于使用了弱引用。网上的文章大多着重分析`ThreadLocal`使用了弱引用会导致内存泄漏，但是另一个问题也同样值得思考：**为什么使用弱引用而不是强引用？**
-
-我们先来看看官方文档的说法：
->To help deal with every large and long-lived usages, the hash table entries user WeakReferences for keys
->为了应对非常大和长时间的用途，哈希表使用弱引用的key
+从表面上看内存泄漏的根源在于使用了弱引用。网上的文章大多着重分析`ThreadLocal`使用了弱引用会导致内存泄漏（其实并不是的，无论用哪种都可能发生内存泄漏），但是另一个问题也同样值得思考：**为什么使用弱引用而不是强引用？**
 
 下面我们分两种情况讨论：
 
 - **key 使用强引用**：引用的`ThreadLocal`的对象被回收了，但是`ThreadLocalMap`还持有`ThreadLocal`的强引用，如果没有手动删除，`ThreadLocal`不会被回收，导致`Entry`内存泄漏。
-- **key使用弱引用**：引用的`ThreadLocal`的对象被回收了，由于`ThreadLocalMap`持有`ThreadLocal`的弱引用，即使没有手动删除，`ThreadLocal`也会被回收。`value`在下一次`ThreadLocalMap`调用`set()`, `get()`，`remove()`的时候会被清除。
+- **key 使用弱引用**：引用的`ThreadLocal`的对象被回收了，由于`ThreadLocalMap`持有`ThreadLocal`(key)的弱引用，即使没有手动删除，因为gc，`ThreadLocal`(key)也会被回收。但是`value`却不会，所以会发生内存泄漏，除非**调用`ThreadLocal`对象的`get()`,`set()`,`remove()`的时候都会清除线程`ThreadLocalMap`里所有`key`为`null`的`value`，可以避免出现内存泄露**。
 
-比较两种情况，我们可以发现：由于`ThreadLocalMap`的生命周期跟`Thread`一样长，如果都没有手动删除对应`key`，都会导致内存泄漏，但是使用弱引用可以多一层保障：**弱引用`ThreadLocal`不会内存泄漏，对应的`value`在下一次`ThreadLocalMap`调用`set()`,`get()`,`remove()`的时候会被清除**。
+比较两种情况，我们可以发现：由于`ThreadLocalMap`的生命周期跟`Thread`一样长，都会导致内存泄漏。
 
-因此，`ThreadLocal`内存泄漏的根源是：**由于`ThreadLocalMap`的生命周期跟`Thread`一样长，如果没有手动删除对应`key`就会导致内存泄漏，而不是因为弱引用**。
+因此，可以理解到为什么JDK源码中要把`Entry`对象，用 **弱引用的`ThreadLocal`对象，设计为key**，那是因为要**手动编写代码释放`ThreadLocalMap`中 `key`为`null`的`Entry`对象**。
+
+>为什么要将`ThreadLocal`设计为弱引用？
+>答：因为弱引用的对象的生命周期直到下一次垃圾回收之前被回收。弱引用的对象将会被置为null。我们可以通过**判断弱引用对象是否已经为null，来进行相关的操作**。在`ThreadLocalMap`中，如果键`ThreadLocal`已经被回收，说明`ThreadLocal`对象已经为null，所以其对应的值已经无法被访问到。这个时候，需要及时手动编写代码清理掉这个键值对，防止内存泄露导致的内存溢出。
 
 ![](https://github.com/love-somnus/interview/wiki/20190101173847.png)
 
