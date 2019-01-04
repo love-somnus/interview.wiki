@@ -36,7 +36,7 @@ public class ReferenceCountingGc {
 
 ![](https://raw.githubusercontent.com/wiki/love-somnus/interview/20190104002.png)
 
-由图可知，obj8、obj9、obj10都没有到GCRoots对象的引用链，即便obj9和obj10之间有引用链，他们还是会被当成垃圾处理，可以进行回收。
+**由图可知，obj8、obj9、obj10都没有到GCRoots对象的引用链，即便obj9和obj10之间有引用链，他们还是会被当成垃圾处理，可以进行回收。**
 
 在Java语言中，可作为GC Roots的对象包括下面几种：
 > - 虚拟机栈中引用的对象（栈帧中的本地变量表）； 
