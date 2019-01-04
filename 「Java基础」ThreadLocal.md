@@ -38,12 +38,12 @@
 - **key 使用强引用**：引用的`ThreadLocal`的对象被回收了，但是`ThreadLocalMap`还持有`ThreadLocal`的强引用，如果没有手动删除，`ThreadLocal`不会被回收，导致`Entry`内存泄漏。
 - **key 使用弱引用**：引用的`ThreadLocal`的对象被回收了，由于`ThreadLocalMap`持有`ThreadLocal`(key)的弱引用，即使没有手动删除，因为gc，`ThreadLocal`(key)也会被回收。但是`value`却不会，所以会发生内存泄漏，除非**调用`ThreadLocal`对象的`get()`,`set()`,`remove()`的时候都会清除线程`ThreadLocalMap`里所有`key`为`null`的`value`，可以避免出现内存泄露**。
 
-比较两种情况，我们可以发现：由于`ThreadLocalMap`的生命周期跟`Thread`一样长，都会导致内存泄漏。
+比较两种情况，我们可以发现：**由于`ThreadLocalMap`的生命周期跟`Thread`一样长，都会导致内存泄漏**。
 
 因此，可以理解到为什么JDK源码中要把`Entry`对象，用 **弱引用的`ThreadLocal`对象，设计为key**，那是因为要**手动编写代码释放`ThreadLocalMap`中 `key`为`null`的`Entry`对象**。
 
->为什么要将`ThreadLocal`设计为弱引用？
->答：因为弱引用的对象的生命周期直到下一次垃圾回收之前被回收。弱引用的对象将会被置为null。我们可以通过**判断弱引用对象是否已经为null，来进行相关的操作**。在`ThreadLocalMap`中，如果键`ThreadLocal`已经被回收，说明`ThreadLocal`对象已经为null，所以其对应的值已经无法被访问到。这个时候，需要及时手动编写代码清理掉这个键值对，防止内存泄露导致的内存溢出。
+> 为什么要将`ThreadLocal`设计为弱引用？
+> 答：因为弱引用的对象的生命周期直到下一次垃圾回收之前被回收。弱引用的对象将会被置为null。我们可以通过**判断弱引用对象是否已经为null，来进行相关的操作**。在`ThreadLocalMap`中，如果键`ThreadLocal`已经被回收，说明`ThreadLocal`对象已经为null，所以其对应的值已经无法被访问到。这个时候，需要及时手动编写代码清理掉这个键值对，防止内存泄露导致的内存溢出。
 
 ![](https://github.com/love-somnus/interview/wiki/20190101173847.png)
 
