@@ -1,6 +1,7 @@
-> - HTTP（jax-rs、springboot）
-> - RPC （thrift、dubbo）
-> 对外http（网络中只有字符串可以穿透防火墙），对内rpc（效率高、速度快）
+> - HTTP（jax-rs、springboot）应用层，跨防火墙，在不同的局域网之间通信
+> - RPC （thrift、dubbo）TPC协议，传输层，优点：速度快；缺点：不能垮防火墙，仅支持局域网通信
+
+    对外http（网络中只有字符串可以穿透防火墙），对内rpc（效率高、速度快）
 
 ### 认识RPC
 
