@@ -41,7 +41,7 @@
 * [「消息中间件」如何保证消息100%可靠投递](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E5%A6%82%E4%BD%95%E4%BF%9D%E8%AF%81%E6%B6%88%E6%81%AF100%25%E5%8F%AF%E9%9D%A0%E6%8A%95%E9%80%92)
 * [「消息中间件」ack机制](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8Dack%E6%9C%BA%E5%88%B6)
 * [「消息中间件」消息持久化](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E6%B6%88%E6%81%AF%E6%8C%81%E4%B9%85%E5%8C%96)
-* [Kafka与RabbitMQ选型](https://github.com/love-somnus/interview/wiki/Kafka%E4%B8%8ERabbitMQ%E9%80%89%E5%9E%8B)
+* [K「消息中间件」Kafka与RabbitMQ选型](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8DKafka%E4%B8%8ERabbitMQ%E9%80%89%E5%9E%8B)
 
 ## 分布式事务
 * [最终一致性分布式事务如何保障实际生产中99.99%高可用？](https://github.com/love-somnus/interview/wiki/%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E6%80%A7%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E5%A6%82%E4%BD%95%E4%BF%9D%E9%9A%9C%E5%AE%9E%E9%99%85%E7%94%9F%E4%BA%A7%E4%B8%AD99.99%25%E9%AB%98%E5%8F%AF%E7%94%A8%EF%BC%9F)
