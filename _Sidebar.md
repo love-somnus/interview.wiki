@@ -48,6 +48,7 @@
 * [最终一致性分布式事务如何保障实际生产中99.99%高可用？](https://github.com/love-somnus/interview/wiki/%E6%9C%80%E7%BB%88%E4%B8%80%E8%87%B4%E6%80%A7%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E5%A6%82%E4%BD%95%E4%BF%9D%E9%9A%9C%E5%AE%9E%E9%99%85%E7%94%9F%E4%BA%A7%E4%B8%AD99.99%25%E9%AB%98%E5%8F%AF%E7%94%A8%EF%BC%9F)
 * [TCC分布式事务的实现原理](https://github.com/love-somnus/interview/wiki/TCC%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E7%9A%84%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
 * [分布式事务解决方案](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+* [分布式事务一致性解决方案](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E4%B8%80%E8%87%B4%E6%80%A7%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 
 ## 分布式锁
 * [分布式锁应该具备哪些条件](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E5%BA%94%E8%AF%A5%E5%85%B7%E5%A4%87%E5%93%AA%E4%BA%9B%E6%9D%A1%E4%BB%B6)
