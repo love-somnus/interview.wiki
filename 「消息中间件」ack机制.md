@@ -30,7 +30,7 @@
 
 大家回看一下下面的消费者代码片段，我们必须是先对指定机器上部署的RabbitMQ建立连接，然后通过这个连接获取一个channel。
 
-```
+```java
 ConnectionFactory factory = new ConnectionFactory();
 factory.setHost("localhost");
 Connection connection = factory.newConnection();
@@ -39,7 +39,7 @@ channel chaannel = connection.createChannel();
 
 而且如果大家还有点印象的话，**我们在仓储服务里对消息的消费、ack等操作，全部都是基于这个channel来进行的**，channel又有点类似于是我们跟RabbitMQ进行通信的这么一个句柄，比如看看下面的代码：
 
-```
+```java
 DeliverCallback deliverCallback = (consumerTag, delivery) ->{
   try{
     String message = new String(delivery.getBody(), "UTF-8");
@@ -66,7 +66,7 @@ DeliverCallback deliverCallback = (consumerTag, delivery) ->{
 
 咱们看看下面的ack代码，是不是带上了一个delivery tag？
 
-```
+```java
 channel.basicAck(delivery.getEnvelope().getDeliveryTag(), false);
 ```
 然后，RabbitMQ根据哪个channel的哪个delivery tag，不就可以唯一定位一次消息投递了？
@@ -86,7 +86,7 @@ channel.basicAck(delivery.getEnvelope().getDeliveryTag(), false);
 
 比如下面那行代码，**把第二个参数设置为true就可以了**。
 
-```
+```java
 channel.basicAck(delivery.getEnvelope().getDeliveryTag(), true);
 ```
 看到这里，大家应该对这个ack机制的底层原理有了稍微进一步的认识了。起码是知道delivery tag是啥东西了，他是实现ack的一个底层机制。
@@ -123,7 +123,7 @@ channel.basicAck(delivery.getEnvelope().getDeliveryTag(), true);
 
 首先，我们来看看下面一段代码：
 
-```
+```java
 DeliverCallback deliverCallback = (consumerTag, delivery) ->{
   try{
     String message = new String(delivery.getBody(), "UTF-8");
@@ -148,7 +148,7 @@ DeliverCallback deliverCallback = (consumerTag, delivery) ->{
 
 我们只要在catch代码块里加入下面的代码即可：
 
-```
+```java
 channel.basicNack(delivery.getEnvelope().getDeliveryTag(), true);
 ```
 **注意上面第二个参数是true**，意思就是让RabbitMQ把这条消息重新投递给其他的仓储服务实例，因为自己没处理成功。
