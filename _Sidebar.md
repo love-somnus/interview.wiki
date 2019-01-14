@@ -39,7 +39,7 @@
 * [消息中间件使用场景](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF)
 * [消息中间件有什么缺点](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%9C%89%E4%BB%80%E4%B9%88%E7%BC%BA%E7%82%B9)
 * [消息中间件如何保证消息100%可靠投递](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%A6%82%E4%BD%95%E4%BF%9D%E8%AF%81%E6%B6%88%E6%81%AF100%25%E5%8F%AF%E9%9D%A0%E6%8A%95%E9%80%92)
-* [「消息中间件」ack机制]https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8Dack%E6%9C%BA%E5%88%B6)
+* [「消息中间件」ack机制](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8Dack%E6%9C%BA%E5%88%B6)
 * [消息中间件消息的持久化](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%B6%88%E6%81%AF%E7%9A%84%E6%8C%81%E4%B9%85%E5%8C%96)
 * [Kafka与RabbitMQ选型](https://github.com/love-somnus/interview/wiki/Kafka%E4%B8%8ERabbitMQ%E9%80%89%E5%9E%8B)
 
