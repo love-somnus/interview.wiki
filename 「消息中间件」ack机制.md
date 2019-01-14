@@ -53,7 +53,7 @@ DeliverCallback deliverCallback = (consumerTag, delivery) ->{
   }
 }
 ```
->另外这里提一句：之前写那篇文章《[消息中间件如何保证消息100%可靠投递](https://github.com/love-somnus/interview/wiki/%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E5%A6%82%E4%BD%95%E4%BF%9D%E8%AF%81%E6%B6%88%E6%81%AF100%25%E5%8F%AF%E9%9D%A0%E6%8A%95%E9%80%92)》讲解手动ack保证数据不丢失的时候，有很多人提出疑问：为什么上面代码里直接是try finally，如果代码有异常，那还是会直接执行finally里的手动ack？其实很简单，自己加上catch就可以了。
+>另外这里提一句：之前写那篇文章《[「消息中间件」如何保证消息100%可靠投递](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E5%A6%82%E4%BD%95%E4%BF%9D%E8%AF%81%E6%B6%88%E6%81%AF100%25%E5%8F%AF%E9%9D%A0%E6%8A%95%E9%80%92)》讲解手动ack保证数据不丢失的时候，有很多人提出疑问：为什么上面代码里直接是try finally，如果代码有异常，那还是会直接执行finally里的手动ack？其实很简单，自己加上catch就可以了。
 
 好的，咱们继续。你大概可以认为这个channel就是进行数据传输的一个管道吧。对于每个channel而言，一个“delivery tag”就可以唯一的标识一次消息投递，这个delivery tag大致而言就是一个不断增长的数字。
 
