@@ -14,7 +14,7 @@
 
 大家看看下面的图，直观的感受一下：
 
-20190114103109.png
+![](https://github.com/love-somnus/interview/wiki/20190114105532.png)
 
 接着，RabbitMQ就会通过自己内部的一个“basic.delivery”方法来投递消息到仓储服务里去，让他消费消息。
 
@@ -57,7 +57,8 @@ DeliverCallback deliverCallback = (consumerTag, delivery) ->{
 
 大家来看看下面的图，相信会很好理解的：
 
-20190114104116.png
+![](https://github.com/love-somnus/interview/wiki/20190114105616.png)
+
 
 如果采用手动ack机制，实际上仓储服务每次消费了一条消息，处理完毕完成调度发货之后，就会发送一个ack消息给RabbitMQ服务器，这个ack消息是会带上自己本次消息的delivery tag的。
 
@@ -76,7 +77,8 @@ channel.basicAck(delivery.getEnvelope().getDeliveryTag(), false);
 
 大家看看下面的图，直观的感受一下。
 
-20190114104246.png
+![](https://github.com/love-somnus/interview/wiki/220190114105652.png)
+
 
 其实这里还有一个很重要的点，就是我们可以设置一个参数，然后就批量的发送ack消息给RabbitMQ，这样可以提升整体的性能和吞吐量。
 
@@ -111,7 +113,8 @@ channel.basicAck(delivery.getEnvelope().getDeliveryTag(), true);
 
 我们再回头看看下面的架构图：
 
-20190114104513.png
+![](https://github.com/love-somnus/interview/wiki/20190114104513.png)
+
 
 ## 仓储服务处理失败时的消息重发
 
@@ -151,7 +154,8 @@ channel.basicNack(delivery.getEnvelope().getDeliveryTag(), true);
 
 同样，我们还是来一张图，大家一起来感受一下：
 
-20190114104733.png
+![](https://github.com/love-somnus/interview/wiki/20190114104733.png)
+
 
 ## 阶段总结
 
