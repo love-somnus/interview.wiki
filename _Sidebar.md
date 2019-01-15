@@ -77,6 +77,7 @@
 ## 数据库
 * [「数据库」事务四大特征](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%95%B0%E6%8D%AE%E5%BA%93%E3%80%8D%E4%BA%8B%E5%8A%A1%E5%9B%9B%E5%A4%A7%E7%89%B9%E5%BE%81)
 * [「数据库」分库分表](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%95%B0%E6%8D%AE%E5%BA%93%E3%80%8D%E5%88%86%E5%BA%93%E5%88%86%E8%A1%A8)
+* [「数据库」分库分表](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%95%B0%E6%8D%AE%E5%BA%93%E3%80%8D%E5%88%86%E5%BA%93%E5%88%86%E8%A1%A8)
 
 ## Maven
 * [Maven：mirror和repository 区别](https://github.com/love-somnus/interview/wiki/Maven%EF%BC%9Amirror%E5%92%8Crepository-%E5%8C%BA%E5%88%AB)
