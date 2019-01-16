@@ -49,7 +49,7 @@ DeliverCallback deliverCallback = (consumerTag, delivery) ->{
   } finally {
     System.out.println("[x]订单完成调度发货");
     //这就是核心代码，手动在代码里对RabbitMQ进行ack
-    channel.basicAck(delivery.getEnvelope().getDeliveryTag, false);
+    channel.basicAck(delivery.getEnvelope().getDeliveryTag(), false);
   }
 }
 ```
@@ -133,7 +133,7 @@ DeliverCallback deliverCallback = (consumerTag, delivery) ->{
   } finally {
     System.out.println("[x]订单完成调度发货");
     //这就是核心代码，手动在代码里对RabbitMQ进行ack
-    channel.basicAck(delivery.getEnvelope().getDeliveryTag, false);
+    channel.basicAck(delivery.getEnvelope().getDeliveryTag(), false);
   }
 }
 ```
