@@ -10,7 +10,7 @@
 
 下面给大家看一段简单的使用代码片段，先直观的感受一下：
 
-```
+```java
 RLock lock = redisson.getLock("myLock");
 lock.lock()'
 lock.unlock();
@@ -45,7 +45,7 @@ lock.unlock();
 
 KEYS[1]代表的是你加锁的那个key，比如说：
 
-```
+```java
 RLock lock = redisson.getLock("myLock");
 ```
 
@@ -61,7 +61,7 @@ ARGV[2]代表的是加锁的客户端的ID，类似于下面这样：
 
 如何加锁呢？很简单，用下面的命令：
 
-```
+```java
 hset myLock
 
 8743c9c0-0795-4907-87fd-6c719a6b4586:1 1
@@ -69,7 +69,7 @@ hset myLock
 
 通过这个命令设置一个hash数据结构，这行命令执行后，会出现一个类似下面的数据结构：
 
-```
+```json
 myLock:
 {
      "8743c9c0-0795-4907-87fd-6c719a6b4586:1":1
@@ -106,7 +106,7 @@ myLock:
 
 比如下面这种代码：
 
-```
+```java
 RLock lock = redisson.getLock("myLock");
 lock.lock()'
 //业务逻辑
@@ -137,7 +137,7 @@ incrby myLock
 
 此时myLock数据结构变为下面这样：
 
-```
+```json
 myLock:
 {
      "8743c9c0-0795-4907-87fd-6c719a6b4586:1":2
