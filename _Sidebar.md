@@ -85,3 +85,6 @@
 
 ## 单点登录
 * [单点登录](https://github.com/love-somnus/interview/wiki/%E5%8D%95%E7%82%B9%E7%99%BB%E5%BD%95)
+
+## nginx
+* [Nginx负载均衡](https://github.com/love-somnus/interview/wiki/Nginx%E8%B4%9F%E8%BD%BD%E5%9D%87%E8%A1%A1)
