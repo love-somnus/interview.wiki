@@ -159,3 +159,34 @@ lock.release();
 其实用开源框架就是这点好，方便。这个Curator框架的zk分布式锁的加锁和释放锁的实现原理，其实就是上面我们说的那样子。
 
 但是如果你要手动实现一套那个代码的话。还是有点麻烦的，要考虑到各种细节，异常处理等等。所以大家如果考虑用zk分布式锁，可以参考下本文的思路。
+
+### 补充（curator可重入锁机制）
+
+```
+// 代码进入：InterProcessMutex.java
+private boolean internalLock(long time, TimeUnit unit) throws Exception {
+        /*
+           Note on concurrency: a given lockData instance
+           can be only acted on by a single thread so locking isn't necessary
+        */
+        Thread currentThread = Thread.currentThread();
+
+        LockData lockData = threadData.get(currentThread);
+        if ( lockData != null ){
+            // re-entering
+            lockData.lockCount.incrementAndGet();
+            return true;
+        }
+        String lockPath = internals.attemptLock(time, unit, getLockNodeBytes());
+        if ( lockPath != null ){
+            LockData newLockData = new LockData(currentThread, lockPath);
+            threadData.put(currentThread, newLockData);
+            return true;
+        }
+        return false;
+    }
+```
+
+每个InterProcessMutex实例，都会**持有一个ConcurrentMap类型的threadData对象，以线程对象作为Key，以LockData作为Value值**。通过判断当前线程threadData是否有值，如果有，则表示线程可以重入该锁，于是将**lockData的lockCount进行累加**；如果没有，则进行锁的抢夺。
+**internals.attemptLock方法返回lockPath!=null时**，表明了该线程已经成功持有了这把锁，于是乎LockData对象被new了出来，并存放到threadData中。
+
