@@ -162,7 +162,8 @@ lock.release();
 
 ### 补充（curator可重入锁机制）
 
-```
+- **加锁**
+```java
 // 代码进入：InterProcessMutex.java
 private boolean internalLock(long time, TimeUnit unit) throws Exception {
         /*
@@ -190,3 +191,33 @@ private boolean internalLock(long time, TimeUnit unit) throws Exception {
 每个InterProcessMutex实例，都会**持有一个ConcurrentMap类型的threadData对象，以线程对象作为Key，以LockData作为Value值**。通过判断当前线程threadData是否有值，如果有，则表示线程可以重入该锁，于是将**lockData的lockCount进行累加**；如果没有，则进行锁的抢夺。
 **internals.attemptLock方法返回lockPath!=null时**，表明了该线程已经成功持有了这把锁，于是乎LockData对象被new了出来，并存放到threadData中。
 
+- **释放锁**
+
+```java
+// 代码进入：InterProcessMutex.java
+    public void release() throws Exception{
+        Thread currentThread = Thread.currentThread();
+        LockData lockData = threadData.get(currentThread);
+        if ( lockData == null ){
+            throw new IllegalMonitorStateException("You do not own the lock: " + basePath);
+        }
+
+        int newLockCount = lockData.lockCount.decrementAndGet();
+        if ( newLockCount > 0 ){
+            return;
+        }
+        if ( newLockCount < 0 ){
+            throw new IllegalMonitorStateException("Lock count has gone negative for lock: " + basePath);
+        }
+        try{
+            internals.releaseLock(lockData.lockPath);
+        }
+        finally{
+            threadData.remove(currentThread);
+        }
+    }
+```
+
+>- 减少重入锁的计数`int newLockCount = lockData.lockCount.decrementAndGet();`，直到变成0。
+>- 释放锁，即移除移除Watchers & 删除创建的节点
+>- 从threadData中，删除自己线程的缓存
