@@ -166,26 +166,26 @@ lock.release();
 ```java
 // 代码进入：InterProcessMutex.java
 private boolean internalLock(long time, TimeUnit unit) throws Exception {
-        /*
-           Note on concurrency: a given lockData instance
-           can be only acted on by a single thread so locking isn't necessary
-        */
-        Thread currentThread = Thread.currentThread();
+    /*
+       Note on concurrency: a given lockData instance
+       can be only acted on by a single thread so locking isn't necessary
+    */
+    Thread currentThread = Thread.currentThread();
 
-        LockData lockData = threadData.get(currentThread);
-        if ( lockData != null ){
-            // re-entering
-            lockData.lockCount.incrementAndGet();
-            return true;
-        }
-        String lockPath = internals.attemptLock(time, unit, getLockNodeBytes());
-        if ( lockPath != null ){
-            LockData newLockData = new LockData(currentThread, lockPath);
-            threadData.put(currentThread, newLockData);
-            return true;
-        }
-        return false;
+    LockData lockData = threadData.get(currentThread);
+    if ( lockData != null ){
+        // re-entering
+        lockData.lockCount.incrementAndGet();
+        return true;
     }
+    String lockPath = internals.attemptLock(time, unit, getLockNodeBytes());
+    if ( lockPath != null ){
+        LockData newLockData = new LockData(currentThread, lockPath);
+        threadData.put(currentThread, newLockData);
+        return true;
+    }
+    return false;
+}
 ```
 
 每个InterProcessMutex实例，都会**持有一个ConcurrentMap类型的threadData对象，以线程对象作为Key，以LockData作为Value值**。通过判断当前线程threadData是否有值，如果有，则表示线程可以重入该锁，于是将**lockData的lockCount进行累加**；如果没有，则进行锁的抢夺。
@@ -195,27 +195,27 @@ private boolean internalLock(long time, TimeUnit unit) throws Exception {
 
 ```java
 // 代码进入：InterProcessMutex.java
-    public void release() throws Exception{
-        Thread currentThread = Thread.currentThread();
-        LockData lockData = threadData.get(currentThread);
-        if ( lockData == null ){
-            throw new IllegalMonitorStateException("You do not own the lock: " + basePath);
-        }
-
-        int newLockCount = lockData.lockCount.decrementAndGet();
-        if ( newLockCount > 0 ){
-            return;
-        }
-        if ( newLockCount < 0 ){
-            throw new IllegalMonitorStateException("Lock count has gone negative for lock: " + basePath);
-        }
-        try{
-            internals.releaseLock(lockData.lockPath);
-        }
-        finally{
-            threadData.remove(currentThread);
-        }
+public void release() throws Exception{
+    Thread currentThread = Thread.currentThread();
+    LockData lockData = threadData.get(currentThread);
+    if ( lockData == null ){
+        throw new IllegalMonitorStateException("You do not own the lock: " + basePath);
     }
+
+    int newLockCount = lockData.lockCount.decrementAndGet();
+    if ( newLockCount > 0 ){
+        return;
+    }
+    if ( newLockCount < 0 ){
+        throw new IllegalMonitorStateException("Lock count has gone negative for lock: " + basePath);
+    }
+    try{
+        internals.releaseLock(lockData.lockPath);
+    }
+    finally{
+        threadData.remove(currentThread);
+    }
+}
 ```
 
 >- 减少重入锁的计数`int newLockCount = lockData.lockCount.decrementAndGet();`，直到变成0。
