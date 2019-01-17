@@ -58,9 +58,9 @@
 
 你会发现，`ReentrantLock`这种东西只是一个外层的API，内核中的锁机制实现都是依赖AQS组件的。
 
-这个`ReentrantLock`之所以用Reentrant打头，意思就是他是一个可重入锁。
+这个`ReentrantLock`之所以用`Reentrant`打头，意思就是他是一个可重入锁。
 
-可重入锁的意思，就是你可以对一个`ReentrantLock`对象多次执行`lock()`加锁和`unlock()`释放锁，也就是可以对一个锁加多次，叫做可重入加锁。
+可重入锁的意思，就是你可以**对一个`ReentrantLock`对象多次执行`lock()`加锁和`unlock()`释放锁，也就是可以对一个锁加多次，叫做可重入加锁**。
 
 大家看明白了那个`state`变量之后，就知道了如何进行可重入加锁！
 
