@@ -4,6 +4,7 @@
 
 ## JVM
 * [「JVM」内存模型](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B)
+* [「JVM」新生代、老年代](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E6%96%B0%E7%94%9F%E4%BB%A3%E3%80%81%E8%80%81%E5%B9%B4%E4%BB%A3)
 * [「JVM」类加载机制](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E5%8A%A0%E8%BD%BD%E6%9C%BA%E5%88%B6)
 * [「JVM」类的主动使用](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E7%9A%84%E4%B8%BB%E5%8A%A8%E4%BD%BF%E7%94%A8)
 * [「JVM」类加载过程](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E7%B1%BB%E5%8A%A0%E8%BD%BD%E8%BF%87%E7%A8%8B)
