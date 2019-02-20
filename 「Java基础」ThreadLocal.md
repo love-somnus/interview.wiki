@@ -67,7 +67,7 @@ static class ThreadLocalMap {
 
 > 为什么要将`ThreadLocal`设计为弱引用？
 >
-> 答：因为弱引用的对象的生命周期直到下一次垃圾回收之前被回收。弱引用的对象将会被置为null。我们可以通过**判断弱引用对象是否已经为null，来进行相关的操作**。在`ThreadLocalMap`中，如果键`ThreadLocal`已经被回收，说明`ThreadLocal`对象已经为null，所以其对应的值已经无法被访问到。这个时候，需要及时手动编写代码清理掉这个键值对，防止内存泄露导致的内存溢出。
+> 答：因为弱引用的对象的生命周期直到下一次垃圾回收之前被回收。弱引用的对象将会被置为null。我们可以通过**判断弱引用对象是否已经为null，来进行相关的操作**。在`ThreadLocalMap`中，如果键`ThreadLocal`已经被回收，说明`ThreadLocal`对象已经为null，所以其对应的值已经无法被访问到。这个时候，**需要及时手动编写代码清理掉这个键值对，防止内存泄露导致的内存溢出**。
 
 ![](https://github.com/love-somnus/interview/wiki/20190101173847.png)
 
