@@ -16,7 +16,7 @@
 * [「业务场景」游戏兑换码](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E4%B8%9A%E5%8A%A1%E5%9C%BA%E6%99%AF%E3%80%8D%E6%B8%B8%E6%88%8F%E5%85%91%E6%8D%A2%E7%A0%81)
 
 ## 性能优化
-* [「「性能优化」SQL](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8DSQL)
+* [「性能优化」SQL](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8DSQL)
 * [「性能优化」索引](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E7%B4%A2%E5%BC%95)
 * [「性能优化」大事务](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%A4%A7%E4%BA%8B%E5%8A%A1)
 * [「性能优化」分页处理](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%88%86%E9%A1%B5%E5%A4%84%E7%90%86)
