@@ -1,6 +1,6 @@
 ### 背景
 
-据[Redisson官网](https://www.bookstack.cn/read/redisson-doc-cn/overview.md)的介绍，Redisson是一个Java Redis客户端，与Spring 提供给我们的 `RedisTemplate `工具没有本质的区别，可以把它看做是一个功能更强大的客户端（虽然官网上声称`Redisson`不只是一个Java Redis客户端）
+据[Redisson官网](https://github.com/redisson/redisson/wiki)的介绍，Redisson是一个Java Redis客户端，与Spring 提供给我们的 `RedisTemplate `工具没有本质的区别，可以把它看做是一个功能更强大的客户端（虽然官网上声称`Redisson`不只是一个Java Redis客户端）
 
 我想我们用到 `Redisson` 最多的场景一定是分布式锁，一个基础的分布式锁具有三个特性：
 
