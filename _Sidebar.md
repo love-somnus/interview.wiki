@@ -75,6 +75,7 @@
 ## 分布式锁
 * [分布式锁应该具备哪些条件](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E5%BA%94%E8%AF%A5%E5%85%B7%E5%A4%87%E5%93%AA%E4%BA%9B%E6%9D%A1%E4%BB%B6)
 * [「分布式锁」悲观锁](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E3%80%8D%E6%82%B2%E8%A7%82%E9%94%81)
+* [「分布式锁」watch dog 机制](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E3%80%8Dwatch-dog-%E6%9C%BA%E5%88%B6)
 * [Redis分布式锁的实现原理](https://github.com/love-somnus/interview/wiki/Redis%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E7%9A%84%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
 * [Zookeeper分布式锁的实现原理](https://github.com/love-somnus/interview/wiki/Zookeeper%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E7%9A%84%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
 * [分布式锁高并发优化实践](https://github.com/love-somnus/interview/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E9%AB%98%E5%B9%B6%E5%8F%91%E4%BC%98%E5%8C%96%E5%AE%9E%E8%B7%B5)
