@@ -41,8 +41,8 @@
 * [限流](https://github.com/love-somnus/interview/wiki/%E9%99%90%E6%B5%81)
 * [幂等性](https://github.com/love-somnus/interview/wiki/%E5%B9%82%E7%AD%89%E6%80%A7)
 * [流量削峰](https://github.com/love-somnus/interview/wiki/%E6%B5%81%E9%87%8F%E5%89%8A%E5%B3%B0)
-* [缓存击穿](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E5%87%BB%E7%A9%BF)
 * [缓存穿透](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E7%A9%BF%E9%80%8F)
+* [缓存击穿](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E5%87%BB%E7%A9%BF)
 * [缓存雪崩](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E9%9B%AA%E5%B4%A9)
 
 ## 并发编程
