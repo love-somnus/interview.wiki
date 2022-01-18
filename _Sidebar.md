@@ -55,6 +55,7 @@
 * [「并发编程」线程池](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8D%E7%BA%BF%E7%A8%8B%E6%B1%A0)
 * [「并发编程」synchronized和ReentrantLock的区别](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8Dsynchronized%E5%92%8CReentrantLock%E7%9A%84%E5%8C%BA%E5%88%AB)
 * [「并发编程」Java锁分类和特点有哪些](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DJava%E9%94%81%E5%88%86%E7%B1%BB%E5%92%8C%E7%89%B9%E7%82%B9%E6%9C%89%E5%93%AA%E4%BA%9B)
+* [「并发编程」Java锁分类详尽版](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DJava%E9%94%81%E5%88%86%E7%B1%BB%E8%AF%A6%E5%B0%BD%E7%89%88)
 * [「并发编程」乐观锁和悲观锁](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8D%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81)
 
 ## 消息中间件
