@@ -19,6 +19,7 @@
 ## 性能优化
 * [「性能优化」SQL](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8DSQL)
 * [「性能优化」索引](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E7%B4%A2%E5%BC%95)
+* [「性能优化」索引失效场景](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E7%B4%A2%E5%BC%95%E5%A4%B1%E6%95%88%E5%9C%BA%E6%99%AF)
 * [「性能优化」大事务](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%A4%A7%E4%BA%8B%E5%8A%A1)
 * [「性能优化」分页处理](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%88%86%E9%A1%B5%E5%A4%84%E7%90%86)
 * [「性能优化」异步处理](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%BC%82%E6%AD%A5%E5%A4%84%E7%90%86)
