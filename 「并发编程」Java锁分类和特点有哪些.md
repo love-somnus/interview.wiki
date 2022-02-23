@@ -6,6 +6,7 @@
 [![20220223203730.png](https://i.postimg.cc/8CzKsyXX/20220223203730.png)](https://postimg.cc/JsSc2QLj)
 
 - **独享锁**、**共享锁**：独享锁是指该锁一次只能被一个线程持有，共享锁指该锁可以被多个线程持有；synchronized和 ReentrantLock 都是独享锁，ReadWriteLock的读锁是共享锁，写锁是独占锁；ReentrantLock 的独享锁和共享锁也是通过 AQS 来实现的。
+[![20220223203924.png](https://i.postimg.cc/MGn7hgFw/20220223203924.png)](https://postimg.cc/jWrnf3T3)
 
 - **互斥锁**、**读写锁**：其实就是独享锁、共享锁的具体说法；互斥锁实质就是 ReentrantLock，读写锁实质就是 ReadWriteLock。
 
