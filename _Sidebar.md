@@ -39,7 +39,6 @@
 * [「微服务」SpringCloud Gateway 过滤器](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DSpringCloud-Gateway-%E8%BF%87%E6%BB%A4%E5%99%A8)
 
 ## 重点
-* [限流](https://github.com/love-somnus/interview/wiki/%E9%99%90%E6%B5%81)
 * [幂等性](https://github.com/love-somnus/interview/wiki/%E5%B9%82%E7%AD%89%E6%80%A7)
 * [布隆过滤器](https://github.com/love-somnus/interview/wiki/%E5%B8%83%E9%9A%86%E8%BF%87%E6%BB%A4%E5%99%A8)
 * [流量削峰](https://github.com/love-somnus/interview/wiki/%E6%B5%81%E9%87%8F%E5%89%8A%E5%B3%B0)
