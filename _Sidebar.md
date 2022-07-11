@@ -38,14 +38,6 @@
 * [「微服务」Zookeeper和Eureka和Nacos](https://github.com/love-somnus/interview/wiki/Zookeeper%E5%92%8CEureka%E5%92%8CNacos)
 * [「微服务」SpringCloud Gateway 过滤器](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DSpringCloud-Gateway-%E8%BF%87%E6%BB%A4%E5%99%A8)
 
-## 重点
-* [幂等性](https://github.com/love-somnus/interview/wiki/%E5%B9%82%E7%AD%89%E6%80%A7)
-* [布隆过滤器](https://github.com/love-somnus/interview/wiki/%E5%B8%83%E9%9A%86%E8%BF%87%E6%BB%A4%E5%99%A8)
-* [流量削峰](https://github.com/love-somnus/interview/wiki/%E6%B5%81%E9%87%8F%E5%89%8A%E5%B3%B0)
-* [缓存穿透](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E7%A9%BF%E9%80%8F)
-* [缓存击穿](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E5%87%BB%E7%A9%BF)
-* [缓存雪崩](https://github.com/love-somnus/interview/wiki/%E7%BC%93%E5%AD%98%E9%9B%AA%E5%B4%A9)
-
 ## 并发编程
 * [「并发编程」CAS](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DCAS)
 * [「并发编程」ABA](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DABA)
