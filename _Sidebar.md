@@ -12,9 +12,6 @@
 * [「JVM」对象是否存活算法](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%AF%B9%E8%B1%A1%E6%98%AF%E5%90%A6%E5%AD%98%E6%B4%BB%E7%AE%97%E6%B3%95)
 * [「JVM」引用类型](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%BC%95%E7%94%A8%E7%B1%BB%E5%9E%8B)
 
-## 业务场景
-* [「业务场景」游戏兑换码](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E4%B8%9A%E5%8A%A1%E5%9C%BA%E6%99%AF%E3%80%8D%E6%B8%B8%E6%88%8F%E5%85%91%E6%8D%A2%E7%A0%81)
-* [「业务场景」秒杀](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E4%B8%9A%E5%8A%A1%E5%9C%BA%E6%99%AF%E3%80%8D%E7%A7%92%E6%9D%80)
 
 ## 性能优化
 * [「性能优化」SQL](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8DSQL)
