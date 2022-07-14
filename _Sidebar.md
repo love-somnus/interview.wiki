@@ -47,17 +47,6 @@
 * [「并发编程」Java锁分类详尽版](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8DJava%E9%94%81%E5%88%86%E7%B1%BB%E8%AF%A6%E5%B0%BD%E7%89%88)
 * [「并发编程」乐观锁和悲观锁](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8D%E4%B9%90%E8%A7%82%E9%94%81%E5%92%8C%E6%82%B2%E8%A7%82%E9%94%81)
 
-## 消息中间件
-* [「消息中间件」使用场景](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF)
-* [「消息中间件」缺点](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E7%BC%BA%E7%82%B9)
-* [「消息中间件」保证消费者消息不丢失](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E4%BF%9D%E8%AF%81%E6%B6%88%E8%B4%B9%E8%80%85%E6%B6%88%E6%81%AF%E4%B8%8D%E4%B8%A2%E5%A4%B1)
-* [「消息中间件」ack机制](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8Dack%E6%9C%BA%E5%88%B6)
-* [「消息中间件」消费吞吐量的百倍优化](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E6%B6%88%E8%B4%B9%E5%90%9E%E5%90%90%E9%87%8F%E7%9A%84%E7%99%BE%E5%80%8D%E4%BC%98%E5%8C%96)
-* [「消息中间件」消息持久化](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E6%B6%88%E6%81%AF%E6%8C%81%E4%B9%85%E5%8C%96)
-* [「消息中间件」保证生产者消息不丢失](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8D%E4%BF%9D%E8%AF%81%E7%94%9F%E4%BA%A7%E8%80%85%E6%B6%88%E6%81%AF%E4%B8%8D%E4%B8%A2%E5%A4%B1)
-* [「消息中间件」RabbitMQ](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8DRabbitMQ)
-* [「消息中间件」Kafka与RabbitMQ选型](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%B6%88%E6%81%AF%E4%B8%AD%E9%97%B4%E4%BB%B6%E3%80%8DKafka%E4%B8%8ERabbitMQ%E9%80%89%E5%9E%8B)
-
 
 ## Redis
 * [Redis为什么使用单线程](https://github.com/love-somnus/interview/wiki/Redis%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%BF%E7%94%A8%E5%8D%95%E7%BA%BF%E7%A8%8B)
