@@ -56,12 +56,6 @@
 * [「Zookeeper」设计目的](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E8%AE%BE%E8%AE%A1%E7%9B%AE%E7%9A%84)
 * [「Zookeeper」选主流程](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E9%80%89%E4%B8%BB%E6%B5%81%E7%A8%8B)
 
-## 数据库
-* [「数据库」事务四大特征](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%95%B0%E6%8D%AE%E5%BA%93%E3%80%8D%E4%BA%8B%E5%8A%A1%E5%9B%9B%E5%A4%A7%E7%89%B9%E5%BE%81)
-* [「数据库」分库分表](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%95%B0%E6%8D%AE%E5%BA%93%E3%80%8D%E5%88%86%E5%BA%93%E5%88%86%E8%A1%A8)
-* [「数据库」读写分离](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%95%B0%E6%8D%AE%E5%BA%93%E3%80%8D%E8%AF%BB%E5%86%99%E5%88%86%E7%A6%BB)
-* [「数据库」数据库缓存双写一致性](https://github.com/love-somnus/interview/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%BC%93%E5%AD%98%E5%8F%8C%E5%86%99%E4%B8%80%E8%87%B4%E6%80%A7)
-* [「数据库」如何保证数据库和缓存双写一致性？](https://github.com/love-somnus/interview/wiki/%E5%A6%82%E4%BD%95%E4%BF%9D%E8%AF%81%E6%95%B0%E6%8D%AE%E5%BA%93%E5%92%8C%E7%BC%93%E5%AD%98%E5%8F%8C%E5%86%99%E4%B8%80%E8%87%B4%E6%80%A7%EF%BC%9F)
 
 ## Maven
 * [Maven：mirror和repository 区别](https://github.com/love-somnus/interview/wiki/Maven%EF%BC%9Amirror%E5%92%8Crepository-%E5%8C%BA%E5%88%AB)
