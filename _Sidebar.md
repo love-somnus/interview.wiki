@@ -11,17 +11,6 @@
 * [「JVM」引用类型](https://github.com/love-somnus/interview/wiki/%E3%80%8CJVM%E3%80%8D%E5%BC%95%E7%94%A8%E7%B1%BB%E5%9E%8B)
 
 
-## 性能优化
-* [「性能优化」SQL](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8DSQL)
-* [「性能优化」索引](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E7%B4%A2%E5%BC%95)
-* [「性能优化」索引失效场景](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E7%B4%A2%E5%BC%95%E5%A4%B1%E6%95%88%E5%9C%BA%E6%99%AF)
-* [「性能优化」大事务](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%A4%A7%E4%BA%8B%E5%8A%A1)
-* [「性能优化」分页处理](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%88%86%E9%A1%B5%E5%A4%84%E7%90%86)
-* [「性能优化」异步处理](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%BC%82%E6%AD%A5%E5%A4%84%E7%90%86)
-* [「性能优化」重复调用](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E9%87%8D%E5%A4%8D%E8%B0%83%E7%94%A8)
-* [「性能优化」远程调用](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E8%BF%9C%E7%A8%8B%E8%B0%83%E7%94%A8)
-* [「性能优化」辅助功能](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E8%BE%85%E5%8A%A9%E5%8A%9F%E8%83%BD)
-* [「性能优化」分库分表](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E3%80%8D%E5%88%86%E5%BA%93%E5%88%86%E8%A1%A8)
 
 ## 微服务
 * [「微服务」RPC](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%BE%AE%E6%9C%8D%E5%8A%A1%E3%80%8DRPC)
