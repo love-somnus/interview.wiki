@@ -24,16 +24,6 @@
 * [「并发编程」公平锁](https://github.com/love-somnus/interview/wiki/%E3%80%8C%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E3%80%8D%E5%85%AC%E5%B9%B3%E9%94%81)
 
 
-## Zookeeper
-* [「Zookeeper」CAP理论](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8DCAP%E7%90%86%E8%AE%BA)
-* [「Zookeeper」znode节点](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8Dznode%E8%8A%82%E7%82%B9)
-* [「Zookeeper」提供了什么](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E6%8F%90%E4%BE%9B%E4%BA%86%E4%BB%80%E4%B9%88)
-* [「Zookeeper」可以做什么](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E5%8F%AF%E4%BB%A5%E5%81%9A%E4%BB%80%E4%B9%88)
-* [「Zookeeper」角色描述](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E8%A7%92%E8%89%B2%E6%8F%8F%E8%BF%B0)
-* [「Zookeeper」工作原理](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86)
-* [「Zookeeper」设计目的](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E8%AE%BE%E8%AE%A1%E7%9B%AE%E7%9A%84)
-* [「Zookeeper」选主流程](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8D%E9%80%89%E4%B8%BB%E6%B5%81%E7%A8%8B)
-
 
 ## Maven
 * [Maven：mirror和repository 区别](https://github.com/love-somnus/interview/wiki/Maven%EF%BC%9Amirror%E5%92%8Crepository-%E5%8C%BA%E5%88%AB)
