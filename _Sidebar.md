@@ -28,7 +28,7 @@
 * [Redis为什么使用单线程](https://github.com/love-somnus/interview/wiki/Redis%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%BF%E7%94%A8%E5%8D%95%E7%BA%BF%E7%A8%8B)
 * [Redis数据类型](https://github.com/love-somnus/interview/wiki/Redis%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
 * [Redis的持久化方式RDB和AOF的区别](https://github.com/love-somnus/interview/wiki/Redis%E7%9A%84%E6%8C%81%E4%B9%85%E5%8C%96%E6%96%B9%E5%BC%8FRDB%E5%92%8CAOF%E7%9A%84%E5%8C%BA%E5%88%AB)
-* [Redis部署方式](https://github.com/love-somnus/interview/wiki/Redis%E9%83%A8%E7%BD%B2%E6%96%B9%E5%BC%8F)
+
 
 ## Zookeeper
 * [「Zookeeper」CAP理论](https://github.com/love-somnus/interview/wiki/%E3%80%8CZookeeper%E3%80%8DCAP%E7%90%86%E8%AE%BA)
